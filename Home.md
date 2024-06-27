@@ -7,6 +7,7 @@
 1. Clone the project locally.
 2. Copy `.env.example` into `.env`, and change environment variables accordingly.
 3. `docker-compose up --build`.
+4. Run `migration-helper.sh` if it's your first time running the project. (Database migrations)
 
 #### Notes
 
